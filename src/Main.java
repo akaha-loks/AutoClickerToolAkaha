@@ -1,10 +1,17 @@
+import models.Clicker;
+import service.Automation;
+
 
 public class Main{
     
-    static Application app = new Application();
+    public static void main(String[] args) {
 
-    public static void main(String[] args){
+    Clicker clicker = new Clicker();
 
-        app.run();
-    }
+    Automation automation = new Automation(clicker);
+
+    Application app = new Application(automation);
+
+    app.run();
+}
 }

@@ -1,13 +1,17 @@
 import java.util.Scanner;
 
-import models.Clicker;
+import service.Automation;
 
 
 public class Application {
 
     private boolean isRun = true;
     private Scanner scanner = new Scanner(System.in);
-    private Clicker clicker = new Clicker();
+    private Automation automation;
+
+    public Application(Automation automation){
+        this.automation = automation;
+    }
 
     public void run(){
         
@@ -22,7 +26,7 @@ public class Application {
 
             switch (input) {
                 case "1":
-                    clicker.getMousePos();
+                    //automation..getMousePos();
                     break;
                 case "0":
                     isRun = false;
