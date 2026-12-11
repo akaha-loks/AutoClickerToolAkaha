@@ -14,14 +14,14 @@ public class Clicker {
         try{
             robot = new Robot();
         }catch(AWTException e){
-            System.out.println("Не удалось создать Robot");
+            System.out.println("\nНе удалось создать Robot");
         }
     }
 
     public Point getMousePos(){
 
         Point point = MouseInfo.getPointerInfo().getLocation();
-        System.out.println(point.x + ", " + point.y);
+        System.out.println("\nx: " + point.x + " | y: " + point.y);
         return point;
     }
 
@@ -34,13 +34,11 @@ public class Clicker {
 
         robot.mousePress(InputEvent.BUTTON1_DOWN_MASK);
         robot.mouseRelease(InputEvent.BUTTON1_DOWN_MASK);
-        System.out.println("Click!");
     }
 
-    public void clickAt(int x, int y, int delay){
+    public void clickAt(int x, int y){
         
         mouseMove(x, y);
-        robot.delay(delay);
         click();
     }
 }

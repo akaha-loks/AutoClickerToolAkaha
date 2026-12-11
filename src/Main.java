@@ -6,12 +6,12 @@ public class Main{
     
     public static void main(String[] args) {
 
-    Clicker clicker = new Clicker();
+        Clicker clicker = new Clicker();
 
-    Automation automation = new Automation(clicker);
+        Automation automation = new Automation(clicker);
 
-    Application app = new Application(automation);
+        Application app = new Application(automation, clicker);
 
-    app.run();
-}
+        app.run();
+    }
 }
