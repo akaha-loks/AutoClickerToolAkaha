@@ -1,5 +1,7 @@
 import java.util.Scanner;
 
+import models.Clicker;
+
 
 public class Application {
 
